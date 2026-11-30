@@ -12,6 +12,8 @@ const otherDuckdbBindings = DUCKDB_BINDINGS
 module.exports = {
   appId: base.appId,
   productName: base.productName,
+  // electron-builder uses the packaged author's name for the EXE's CompanyName.
+  extraMetadata: { author: { name: "Renzon Cruz" } },
   artifactName: "IRFlow-Timeline-${version}-windows-${arch}.${ext}",
   files: [...base.files, "!node_modules/@ts-evtx/messages/assets/**", ...otherDuckdbBindings],
   asarUnpack: base.asarUnpack,
@@ -29,8 +31,7 @@ module.exports = {
   win: {
     target: [{ target: "dir", arch: ["x64", "arm64"] }],
     executableName: "IRFlow Timeline",
-    // This unsigned folder build can be assembled on Linux without Wine.
-    signAndEditExecutable: false,
+    signExecutable: false,
   },
   directories: { output: "release/windows" },
 };
