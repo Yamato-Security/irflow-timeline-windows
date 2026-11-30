@@ -10,7 +10,8 @@ Extract the complete distribution folder and double-click `IRFlow Timeline.exe`.
 Keep `resources`, `locales`, the DLLs, and the other files beside the executable.
 No Node.js, Python installation, administrator rights, or installer is required.
 Use the x64 build on Intel/AMD Windows and the arm64 build on Windows on ARM.
-This is an unsigned development build.
+The executable lists Renzon Cruz as its company in the Windows file details.
+This is an unsigned development build, so Windows security prompts can still show “Unknown publisher.”
 
 Open evidence from File > Open, drag files into the window, or pass file paths:
 
